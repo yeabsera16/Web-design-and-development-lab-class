@@ -1,0 +1,33 @@
+.content-container {
+    display: flex;
+    gap: 15px; /* Space between content sections */
+    justify-content: space-around; /* Distributes space around items */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.main-article {
+    flex-basis: 60%; /* Sets initial width to 60% of container */
+    flex-grow: 2; /* Allows this element to grow twice as much as others */
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+.sidebar {
+    flex-shrink: 0; /* Prevents this element from shrinking */
+    padding: 15px;
+    background-color: lightgreen;
+    border-radius: 5px;
+}
+
+.ads {
+    flex-grow: 1; /* Allows this element to grow to fill space */
+    padding: 15px;
+    background-color: lightcoral;
+    border-radius: 5px;
+}

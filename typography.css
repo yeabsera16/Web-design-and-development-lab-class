@@ -1,0 +1,51 @@
+/* Set base font and background for all elements */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Main heading styling with serif font and emphasis */
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.2em;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    color: #2c3e50;
+}
+
+/* Description paragraph with improved readability */
+.description {
+    text-align: justify;
+    text-decoration: overline;
+    line-height: 1.6;
+    color: #34495e;
+}
+
+/* Action link with interactive states */
+.action-link {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.action-link:hover {
+    color: #3498db;
+    text-decoration: underline;
+}
+
+.action-link:active {
+    color: #e74c3c;
+}
+
+/* Skills list with custom styling and spacing */
+.skills {
+    list-style-type: square;
+    margin: 20px;
+    padding: 15px;
+}
+
+.skills li {
+    font-size: 1.1em;
+    color: #16a085;
+    margin-bottom: 8px;
+}

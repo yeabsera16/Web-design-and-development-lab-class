@@ -1,0 +1,32 @@
+.profile-container {
+    display: flex;
+    justify-content: space-around; /* Distributes items evenly with space around them */
+    align-items: center;
+    gap: 20px; /* Adds space between flex items */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    max-width: 600px;
+    margin: 50px auto;
+}
+
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    background-color: gray;
+    border-radius: 50%;
+}
+
+.profile-container h2 {
+    color: navy;
+    text-align: center;
+}
+
+.follow-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}

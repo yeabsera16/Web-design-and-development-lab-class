@@ -1,0 +1,46 @@
+<!-- Exercise 4: Registration Form
+Design a conference registration form. Include:
+An <h1> title and a paragraph with a link to the conference site. A form with:
+Text input for name ( required ). Email input.
+Phone input ( pattern ).
+Date input for birthdate.
+Radio buttons for attendance type (e.g., In-Person, Virtual). Checkbox for workshops.
+Textarea for comments.
+Submit and reset buttons.
+Use <fieldset> and <legend> . -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference Registration</title>
+</head>
+<body>
+    <h1>Conference Registration</h1>
+    <p>Learn more about the conference on our <a href="https://conference.example.com">official website</a>.</p>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+                <label>Full Name: <input type="text" name="name" required></label>
+                <label>Email: <input type="email" name="email"></label>
+          <br><br>
+                <label>Phone: <input type="tel" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"></label>
+                <label>Birthdate: <input type="date" name="birthdate"></label>
+        </fieldset>
+        <fieldset>
+            <legend>Attendance Details</legend>
+                <label><input type="radio" name="attendance" value="in-person"> In-Person</label>
+                <label><input type="radio" name="attendance" value="virtual"> Virtual</label>
+                <label><input type="checkbox" name="workshops"> I would like to attend workshops</label>
+        </fieldset>
+        <fieldset>
+            <legend>Additional Information</legend>
+                <label>Comments or Special Requests:<br>
+                    <textarea name="comments" rows="4" cols="50"></textarea>
+                </label>
+        </fieldset>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+    </form>
+</body>
+</html>

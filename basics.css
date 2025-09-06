@@ -1,0 +1,26 @@
+/* Set font family for all elements */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* Style for div elements */
+div {
+    background-color: #F9E79F;
+    padding: 15px;
+}
+
+/* Style for the special ID */
+#special {
+    border: 2px solid #27AE60;
+    margin: 20px;
+}
+
+/* This is a CSS comment explaining that the following rule is commented out */
+/* body {
+    background-color: #F2F3F4;
+} */
+
+/* Another CSS comment explaining this rule for paragraph text alignment */
+p {
+    text-align: justify;
+}

@@ -1,0 +1,57 @@
+
+        * {
+            font-family: Arial, sans-serif;
+        }
+        body {
+            margin: 0;
+        }
+        /* Fixed header stays at top */
+        .top-bar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            z-index: 1000;
+        }
+        /* Center main content */
+        .main-content {
+            max-width: 900px;
+            margin: 60px auto 20px;
+        }
+        /* Flexbox for items with spacing */
+        .flex-section {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            position: relative;
+            margin-bottom: 20px;
+        }
+        /* Basic item styling */
+        .item {
+            display: block;
+            background-color: #f0f0f0;
+            padding: 20px;
+            width: 120px;
+        }
+        /* Highlighted item overlaps others */
+        .highlight {
+            position: absolute;
+            z-index: 10;
+            background-color: #ffd700;
+            transform: translate(10px, -10px);
+        }
+        /* Sidebar floats left */
+        .sidebar {
+            float: left;
+            width: 150px;
+            background-color: #e0e0e0;
+            padding: 15px;
+            margin-right: 20px;
+        }
+        /* Clear float and add spacing */
+        .clear-content {
+            clear: both;
+            margin-top: 20px;
+        }

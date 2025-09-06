@@ -1,0 +1,114 @@
+<!-- Exercise 6: Interactive Study Guide
+Build a study guide for a subject. Include:
+An <h1> title and <h2> for sections (e.g., "HTML", "JavaScript"). For each section:
+A paragraph (30+ words).
+An ordered list of 5 concepts.
+A table (3 rows) with columns: Resource Name, Type, URL (as <a> ), using summary and <thead> .
+An image (use https://via.placeholder.com/150 ) with width and height . A form with name, email, comments (textarea), and a select for rating (1-5). -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Guide</title>
+</head>
+<body>
+    <h1>Web Development Study Guide</h1>
+    <h2>HTML</h2>
+    <p>HTML (HyperText Markup Language) is the standard markup language for creating web pages. It describes the structure of a web page and consists of a series of elements that tell the browser how to display content.</p>
+    <ol>
+        <li>Document Structure</li>
+        <li>Text Formatting</li>
+        <li>Links and Anchors</li>
+        <li>Images and Multimedia</li>
+        <li>Forms and Input Elements</li>
+    </ol>
+    <table border="1" summary="HTML learning resources">
+        <thead>
+            <tr>
+                <th>Resource Name</th>
+                <th>Type</th>
+                <th>URL</th>
+            </tr>
+        </thead>
+        <tr>
+            <td>MDN Web Docs</td>
+            <td>Documentation</td>
+            <td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML Guide</a></td>
+        </tr>
+        <tr>
+            <td>W3Schools</td>
+            <td>Tutorials</td>
+            <td><a href="https://www.w3schools.com/html/">W3Schools HTML</a></td>
+        </tr>
+        <tr>
+            <td>HTML5 Specification</td>
+            <td>Reference</td>
+            <td><a href="https://html.spec.whatwg.org/">HTML Standard</a></td>
+        </tr>
+    </table>
+    <img src="https://via.placeholder.com/150" alt="HTML concept illustration" width="150" height="150">
+    <h2>JavaScript</h2>
+    <p>JavaScript is a programming language that enables interactive web pages. It is an essential part of web applications and allows for dynamic content updates, interactive maps, and animated graphics.</p>
+    <ol>
+        <li>Variables and Data Types</li>
+        <li>Functions and Scope</li>
+        <li>DOM Manipulation</li>
+        <li>Event Handling</li>
+        <li>Asynchronous Programming</li>
+    </ol>
+    <table border="1" summary="JavaScript learning resources">
+        <thead>
+            <tr>
+                <th>Resource Name</th>
+                <th>Type</th>
+                <th>URL</th>
+            </tr>
+        </thead>
+        <tr>
+            <td>JavaScript.info</td>
+            <td>Tutorial</td>
+            <td><a href="https://javascript.info/">Modern JavaScript Tutorial</a></td>
+        </tr>
+        <tr>
+            <td>Eloquent JavaScript</td>
+            <td>Book</td>
+            <td><a href="https://eloquentjavascript.net/">Eloquent JavaScript</a></td>
+        </tr>
+        <tr>
+            <td>MDN JavaScript</td>
+            <td>Documentation</td>
+            <td><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">MDN JavaScript</a></td>
+        </tr>
+    </table>
+    <img src="https://via.placeholder.com/150" alt="JavaScript concept illustration" width="150" height="150">
+    <h2>Feedback Form</h2>
+    <form>
+        <p>
+            <label>Name: <input type="text" name="name"></label>
+        </p>
+        <p>
+            <label>Email: <input type="email" name="email"></label>
+        </p>
+        <p>
+            <label>Comments:<br>
+                <textarea name="comments" rows="4" cols="50"></textarea>
+            </label>
+        </p>
+        <p>
+            <label>Rating:
+                <select name="rating">
+                    <option value="1">1 - Poor</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="3">3 - Good</option>
+                    <option value="4">4 - Very Good</option>
+                    <option value="5">5 - Excellent</option>
+                </select>
+            </label>
+        </p>
+        <p>
+            <input type="submit" value="Submit Feedback">
+        </p>
+    </form>
+</body>
+</html>

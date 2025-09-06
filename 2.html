@@ -1,0 +1,77 @@
+<!-- Exercise 2: Course Timetable
+Build an HTML page for a weekly course schedule. Include:
+A table with 6 columns (Day, Time, Course, Instructor, Room, Notes) using border ,     , and summary . At least 5 rows, with <thead> and <th scope="col"> .
+An <h1> title and a paragraph with a link to the course website.
+Use align="center" for one row and colspan in a <tfoot> for a note. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Timetable</title>
+</head>
+<body>
+    <h1>Weekly Course Schedule</h1>
+    <p>View the complete course catalog on the <a href="https://www.hilcoe.net">university website</a>.</p>
+    
+    <table border="1" summary="Weekly course schedule with day, time, course name, instructor, room number, and notes">
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Time</th>
+                <th scope="col">Course</th>
+                <th scope="col">Instructor</th>
+                <th scope="col">Room</th>
+                <th scope="col">Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>9:00 - 10:30</td>
+                <td>cs322</td>
+                <td>Abebe</td>
+                <td>401</td>
+                <td>Bring pc</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>11:00 - 12:30</td>
+                <td>cs461</td>
+                <td>Bekele</td>
+                <td>202</td>
+                <td>Laptop required</td>
+            </tr>
+            <tr align="center">
+                <td>Wednesday</td>
+                <td>10:00 - 11:30</td>
+                <td>Physics</td>
+                <td>Kebede</td>
+                <td>303</td>
+                <td>Lab session</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>9:30 - 11:00</td>
+                <td>English</td>
+                <td>chala</td>
+                <td>201</td>
+                <td>Essay due</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>14:00 - 15:30</td>
+                <td>History</td>
+                <td>shanko</td>
+                <td>302</td>
+                <td>Group discussion</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6">Note: All students must attend at least 80% of classes to be eligible for final exams</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

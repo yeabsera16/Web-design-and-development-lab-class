@@ -1,0 +1,67 @@
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            font-size: 16px; /* Base font size for rem units */
+        }
+        
+        /* Skip link for accessibility - positioned off-screen until focused */
+        .skip-link {
+            position: absolute;
+            top: -50px;
+            background-color: #2c3e50;
+            color: white;
+            padding: 0.5rem 1rem;
+            z-index: 1000;
+        }
+        
+        .skip-link:focus {
+            top: 10px;
+        }
+        
+        /* Main content section */
+        #main-section {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1.5rem;
+        }
+        
+        /* Main title styling */
+        .main-title {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+        
+        /* Paragraph default styling */
+        p {
+            color: #7f8c8d;
+        }
+        
+        /* Description class overrides paragraph styling */
+        .description {
+            color: #34495e;
+            line-height: 1.6;
+        }
+        
+        /* Button styling with high contrast */
+        .submit-btn {
+            background-color: #2c3e50;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        .submit-btn:hover, .submit-btn:focus {
+            background-color: #1a252f;
+            outline: 2px solid #3498db;
+        }
+        
+        /* Media query for smaller screens */
+        @media (max-width: 600px) {
+            .main-title {
+                font-size: 1.3rem !important;
+            }
+        }

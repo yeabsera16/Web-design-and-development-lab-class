@@ -1,0 +1,124 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main article container */
+.main {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 700px;
+}
+
+/* Descendant combinator - styles all paragraphs inside .main */
+.main p {
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Child combinator - styles direct h2 child of .main */
+.main > h2 {
+    color: #2c3e50;
+    font-size: 28px;
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+/* Pseudo-element to add content before the h2 */
+.main > h2::before {
+    content: "➤ ";
+    color: #e74c3c;
+}
+
+/* Adjacent sibling combinator - styles paragraph immediately following h2 */
+h2 + p {
+    font-style: italic;
+    color: #7f8c8d !important;
+    font-size: 18px;
+}
+
+/* General sibling combinator - styles all paragraphs after .lead */
+.lead ~ p {
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+/* Container for spans */
+.span-container {
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Pseudo-class to style the first span in the div */
+.span-container span:first-child {
+    font-weight: bold;
+    color: #2980b9;
+}
+
+/* Pseudo-class to style every even span in the div */
+.span-container span:nth-child(even) {
+    color: #c0392b;
+}
+
+/* Container for inputs */
+.input-container {
+    margin-top: 25px;
+}
+
+/* Attribute selector to style text input */
+input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Attribute selector with pseudo-class for password input on focus */
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Styling for password input on focus */
+input[type="password"]:focus {
+    border-color: #9b59b6;
+    outline: none;
+}
+
+/* Additional styling for inputs */
+input[type="text"]:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+
+input[type="password"]:focus {
+    box-shadow: 0 0 8px rgba(155, 89, 182, 0.5);
+}
+

@@ -1,0 +1,25 @@
+.blog-container {
+    display: flex;
+    flex-direction: row; /* Arranges items in a row (left to right) */
+    justify-content: space-between; /* Distributes items evenly with space between */
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.blog-preview {
+    flex: 1; /* Allows each preview to grow equally and fill available space */
+    padding: 15px;
+    background-color: lightblue;
+    border-radius: 5px;
+}
+
+.blog-preview h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 0;
+}

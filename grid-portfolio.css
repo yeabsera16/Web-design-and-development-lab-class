@@ -1,0 +1,46 @@
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 columns of equal width */
+    grid-template-areas: 
+        "header header header" /* Header spans all 3 columns */
+        "project skills contact"; /* Defines the main content areas */
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.portfolio-header {
+    grid-column: 1 / -1; /* Makes header span from first to last column */
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.project { grid-area: project; }
+.skills { grid-area: skills; }
+.contact { grid-area: contact; }
+
+.portfolio-section {
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+.skills-flex {
+    display: flex;
+    justify-content: space-evenly; /* Distributes skill badges with equal space */
+    margin-top: 10px;
+}
+
+.skill-badge {
+    padding: 8px 15px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 20px;
+}
